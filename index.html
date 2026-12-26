@@ -294,6 +294,9 @@ const DATA = [
     desc_it:"Il Local AI Lab: Whisper, TTS/STT, voice cloning, agenti Ollama, MCP e documenti intelligenti — tutto in locale, tutto in Docker, tutto sulla stessa rete.",
     desc_en:"The Local AI Lab: Whisper, TTS/STT, voice cloning, Ollama agents, MCP and document intelligence — all local, all Dockerized, all on the same network.",
     subs:[
+    { it:"🧱 Capire l'AI da zero", en:"🧱 Understand AI from zero", items:[
+      ["MyFirstModel","Il mio primo modello: costruisci da zero una piccola rete neurale, un'idea per volta, da un numero solo a un modello che scrive con PyTorch. 20 lezioni con video; le prime 15 si provano nella pagina (IT/EN). Nato per imparare: può contenere errori","My first model: build a small neural network from zero, one idea at a time, from a single number to a model that writes with PyTorch. 20 lessons with videos; the first 15 run in the page (IT/EN). Made to learn: it may contain mistakes",{demo:"MyFirstModel"}],
+    ]},
     { it:"🎙️ Voce e parlato", en:"🎙️ Speech & Voice", items:[
       ["openai-whisper-docker","Ambiente Docker per OpenAI Whisper, riconoscimento vocale automatico","Docker environment for OpenAI Whisper automatic speech recognition",{star:176}],
       ["myshell-openvoice-docker","OpenVoice (MyShell AI) in Docker: manipolazione e conversione della voce","OpenVoice (MyShell AI) voice manipulation & conversion in Docker",{star:41}],
@@ -307,6 +310,7 @@ const DATA = [
     ]},
     { it:"🧠 LLM, agenti e Ollama", en:"🧠 LLM, Agents & Ollama", items:[
       ["local-ai-lab","L'hub della famiglia AI locale: mappa dei progetti, convenzioni condivise e pipeline componibili","The hub of the local AI family: project map, shared conventions and composable pipelines",{}],
+      ["local-ai-core","I servizi di AI locale dietro una sola API e una pagina web: ricerca per significato e risposte con le fonti sulle tue note, PDF e scansioni in Markdown, trascrizioni, immagini e voce, tutto sulla tua GPU","Local AI services behind one API and one web page: semantic search and cited answers over your notes, PDFs and scans to Markdown, transcription, images and speech, all on your own GPU",{}],
       ["ollama-docker","Ollama + Open WebUI con supporto NVIDIA: il cuore del Local AI Lab","Ollama + Open WebUI with NVIDIA support: the heart of the Local AI Lab",{}],
       ["mcp-lab","Playground Model Context Protocol: dai \"braccia e gambe\" a un LLM con tool locali","Model Context Protocol playground: give an LLM \"arms and legs\" with local tools",{}],
       ["ollama-agents","Architettura Docker Compose per agenti AI specializzati","Docker Compose architecture for multiple specialized AI agents",{}],
@@ -387,6 +391,17 @@ const DATA = [
       ["multipass_ssl_certificate_management","Gestione di certificati SSL con VM Multipass","SSL certificate management with Multipass VMs",{}],
     ]},
   ]},
+  { id:"apps", it:"🖥️ Manzolo OS e programmi", en:"🖥️ Manzolo OS & Programs",
+    desc_it:"Un Linux personale, i programmi che ci stanno dentro e una WinPE per rimettere in piedi i PC che non partono.",
+    desc_en:"A personal Linux, the programs that live in it, and a WinPE to rescue PCs that do not start.",
+    items:[
+    ["manzolo-os","Un Linux personale piccolo, che parte in pochi secondi e porta solo quello che serve, su Debian, Ubuntu o Arch: ISO live con base Debian da provare senza toccare il PC, file disco per Ventoy con le altre due, e gli appunti per farsi il proprio. In cammino verso la 1.0","A small personal Linux that starts in seconds and carries only what it needs, on Debian, Ubuntu or Arch: Debian-based live ISOs to try without touching the PC, disk files for Ventoy with the other two, and the notes to make your own. On its way to 1.0",{}],
+    ["manzolo-commander","File manager a due pannelli alla Midnight Commander, ma grafico: anteprime, archivi, segnalibri e plugin. C e GTK3, per Linux e Windows","Two-panel file manager after Midnight Commander, but graphical: previews, archives, bookmarks and plugins. C and GTK3, for Linux and Windows",{}],
+    ["manzolo-notepad","Editor di testo essenziale: schede, colori per il codice, confronto fra due file, selezione a colonna. C e GTK3, per Linux e Windows","Minimal text editor: tabs, syntax colours, two files side by side, column selection. C and GTK3, for Linux and Windows",{}],
+    ["manzolo-icons","Il tema di icone Manzolo per piccoli programmi GTK, chiaro e scuro: SVG disegnati a mano","The Manzolo icon theme for small GTK programs, light and dark: hand-written SVG",{}],
+    ["manzolo-pe","La tua WinPE fatta da zero con l'ADK gratuito di Microsoft: uno script, una ISO avviabile (BIOS, UEFI, Ventoy) con desktop e strumenti per capire cos'ha un PC che non parte","Your own WinPE built from scratch with Microsoft's free ADK: one script, a bootable ISO (BIOS, UEFI, Ventoy) with a desktop and tools to find out what is wrong with a PC that does not start",{}],
+    ["manzolo-pe-shell","Una piccola shell per Windows PE: desktop, barra e menu Start in un solo programma da 40 KB","A small shell for Windows PE: desktop, taskbar and Start menu in one 40 KB program",{}],
+  ]},
   { id:"docker", it:"🐳 Tool Docker", en:"🐳 Docker Tools",
     desc_it:"Container pronti all'uso per servizi e strumenti di tutti i giorni: da Packet Tracer al tuo repository PPA personale.",
     desc_en:"Ready-to-use containers for everyday services and tools: from Packet Tracer to your own PPA-style repository.",
@@ -403,6 +418,9 @@ const DATA = [
     desc_it:"Gli attrezzi di tutti i giorni: backup, note cifrate, prompt zsh, dashboard da terminale e piccole utility.",
     desc_en:"Everyday tools: backups, encrypted notes, zsh prompt, terminal dashboards and small utilities.",
     items:[
+    ["hackrf-web","La radio nel browser con un HackRF One: bande, spettro, waterfall e registrazioni; trasmette un file audio sulle bande radioamatoriali (serve la patente)","The radio in your browser with a HackRF One: bands, spectrum, waterfall and recordings; transmits an audio file on the amateur bands (licence needed)",{}],
+    ["garmin-activities","Manzolo Fit: le attività di un orologio Garmin sfogliate come un album di foto, con mappa, calendario e statistiche, tutto in locale","Manzolo Fit: browse the activities of a Garmin watch like a photo roll, with map, calendar and statistics, all local",{}],
+    ["flow-manager","Flussi decisionali interattivi scritti in YAML: una domanda alla volta fino all'esito, con editor visuale ed esportazione in PDF","Interactive decision flows written in YAML: one question at a time down to the outcome, with a visual builder and PDF export",{demo:"flow-manager"}],
     ["rsync-backup","Backup rsync unificato: configurazione a plugin, anteprima da CLI, dry-run e TUI interattiva","Unified rsync backup: plugin-based config, CLI preview, dry-run and an interactive TUI",{}],
     ["private-backup","Backup cifrato dei file privati: remoti via SSH, GPG AES256, restore selettivo, upload su Google Drive con rclone","Encrypted backup of private files: SSH remotes, GPG AES256, selective restore, Google Drive upload via rclone",{}],
     ["notevault","Knowledge base self-hosted multiutente con vault di segreti cifrati AES-256-GCM (FastAPI + Next.js)","Self-hosted multi-user knowledge base with an AES-256-GCM encrypted secrets vault (FastAPI + Next.js)",{}],
@@ -434,6 +452,10 @@ const DATA = [
       ["ProteinSuite","Web app didattica su proteine, FASTA e proprietà biochimiche (IT/EN)","Educational web app for proteins, FASTA and biochemical properties (IT/EN)",{demo:"ProteinSuite"}],
       ["MuseoScientificoVirtuale","Portale di esperienze scientifiche interattive","Portal of interactive science experiences",{demo:"MuseoScientificoVirtuale"}],
       ["quiz-didattici","Raccolta di quiz educativi interattivi","Collection of interactive educational quizzes",{demo:"quiz-didattici"}],
+    ]},
+    { it:"🔌 Elettronica al banco", en:"🔌 Electronics at the bench", items:[
+      ["piccolo-elettronico","Schede animate dei componenti elettronici, ognuna col suo laboratorio dei guasti: multimetro e oscilloscopio virtuali e «indovina il guasto». Fatto per il telefono","Animated cards of the electronic components, each with its own fault lab: virtual multimeter and oscilloscope, and «guess the fault». Made for phones (Italian)",{demo:"piccolo-elettronico"}],
+      ["banco-prova","Banco di prova: componenti, multimetro e oscilloscopio che si usano, e sbagliano, come quelli veri. 24 esercizi con varianti e un banco libero (IT/EN)","Test bench: components, a multimeter and an oscilloscope that work, and go wrong, like the real ones. 24 exercises with variants and a free bench (IT/EN)",{demo:"banco-prova"}],
     ]},
     { it:"💻 Informatica interattiva (EDU)", en:"💻 Interactive Computer Science (EDU)", items:[
       ["NumberSimulator","Come i computer rappresentano i numeri, ogni bit passo per passo: basi, complemento a due, IEEE 754, UTF-8, 14 livelli + sandbox (IT/EN)","How computers represent numbers, every bit step by step: bases, two's complement, IEEE 754, UTF-8, 14 levels + sandbox (IT/EN)",{demo:"NumberSimulator",edu:true}],

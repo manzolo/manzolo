@@ -8,11 +8,17 @@
 
 Appassionato di Linux, Docker, Git, AI in locale e retrogaming — costruisco tool, laboratori e container, soprattutto per divertimento e per imparare (di questi tempi molto con **Claude** e **Codex**). Vivo in Toscana; al **CNR-IFAC** mando avanti un datacenter di medie dimensioni insieme ad altri due colleghi. Da autodidatta, per scelta. Fuori dal codice: radioamatore **IU5VMO** (patente presa, stazione ancora da montare) e scrivo canzoni, soprattutto per me, con [Suno](https://suno.com/@manzolo).
 
-> 🗂️ **Menu interattivo dei progetti:** [manzolo.github.io/manzolo](https://manzolo.github.io/manzolo/) — una home coi macroargomenti e sottopagine dedicate ([🤖 AI & LLM](https://manzolo.github.io/manzolo/#/ai) · [🧪 Laboratori](https://manzolo.github.io/manzolo/#/labs) · [🐳 Docker](https://manzolo.github.io/manzolo/#/docker) · [🛠️ Tool](https://manzolo.github.io/manzolo/#/tools) · [🔬 Scienza](https://manzolo.github.io/manzolo/#/science) · [🗃️ Altri repo](https://manzolo.github.io/manzolo/#/more), aggiornati dal vivo), con ricerca globale e stelle aggiornate da GitHub.
+> 🗂️ **Menu interattivo dei progetti:** [manzolo.github.io/manzolo](https://manzolo.github.io/manzolo/) — una home coi macroargomenti e sottopagine dedicate ([🤖 AI & LLM](https://manzolo.github.io/manzolo/#/ai) · [🧪 Laboratori](https://manzolo.github.io/manzolo/#/labs) · [🖥️ Manzolo OS](https://manzolo.github.io/manzolo/#/apps) · [🐳 Docker](https://manzolo.github.io/manzolo/#/docker) · [🛠️ Tool](https://manzolo.github.io/manzolo/#/tools) · [🔬 Scienza](https://manzolo.github.io/manzolo/#/science) · [🗃️ Altri repo](https://manzolo.github.io/manzolo/#/more), aggiornati dal vivo), con ricerca globale e stelle aggiornate da GitHub.
 
 ### 🤖 AI & LLM
 
 Mi piace far girare l'AI **in locale**: riconoscimento vocale, voice cloning, agenti LLM, analisi documenti — tutto Dockerizzato, senza API key cloud. Tutti questi progetti formano il **[Local AI Lab](https://github.com/manzolo/local-ai-lab)**: condividono le stesse convenzioni (rete `local-ai-net`, `OLLAMA_HOST`) e si combinano in pipeline.
+
+#### 🧱 Capire l'AI da zero
+
+| Repo | Descrizione |
+|------|-------------|
+| [MyFirstModel](https://github.com/manzolo/MyFirstModel) | Il mio primo modello: costruisci da zero una piccola rete neurale, un'idea per volta, da un numero solo a un modello che scrive con PyTorch. 20 lezioni con video; le prime 15 si provano nella pagina (IT/EN). Nato per imparare: può contenere errori · [🌐 Apri](https://manzolo.github.io/MyFirstModel/) |
 
 #### 🎙️ Voce e parlato
 
@@ -32,6 +38,7 @@ Mi piace far girare l'AI **in locale**: riconoscimento vocale, voice cloning, ag
 | Repo | Descrizione |
 |------|-------------|
 | [local-ai-lab](https://github.com/manzolo/local-ai-lab) 🧠 | L'hub della famiglia AI locale: mappa dei progetti, convenzioni e pipeline componibili |
+| [local-ai-core](https://github.com/manzolo/local-ai-core) | I servizi di AI locale dietro una sola API e una pagina web: ricerca per significato e risposte con le fonti sulle tue note, PDF e scansioni in Markdown, trascrizioni, immagini e voce, tutto sulla tua GPU |
 | [ollama-docker](https://github.com/manzolo/ollama-docker) | Ollama + Open WebUI con supporto NVIDIA: il cuore del Local AI Lab |
 | [mcp-lab](https://github.com/manzolo/mcp-lab) | Playground Model Context Protocol: dai "braccia e gambe" a un LLM con tool locali |
 | [ollama-agents](https://github.com/manzolo/ollama-agents) | Architettura Docker Compose per agenti AI specializzati |
@@ -77,6 +84,17 @@ Mi piace far girare l'AI **in locale**: riconoscimento vocale, voice cloning, ag
 | Altri plugin qlab | [dns](https://github.com/manzolo/qlab-plugin-dns-lab) · [dhcp](https://github.com/manzolo/qlab-plugin-dhcp-lab) · [firewall](https://github.com/manzolo/qlab-plugin-firewall-lab) · [vpn](https://github.com/manzolo/qlab-plugin-vpn-lab) · [ssh](https://github.com/manzolo/qlab-plugin-ssh-lab) · [pxe](https://github.com/manzolo/qlab-plugin-pxe-lab) · [nginx](https://github.com/manzolo/qlab-plugin-nginx-lab) · [apache](https://github.com/manzolo/qlab-plugin-apache-lab) · [mail](https://github.com/manzolo/qlab-plugin-mail-lab) · [ldap](https://github.com/manzolo/qlab-plugin-ldap-lab) · [pam](https://github.com/manzolo/qlab-plugin-pam-lab) · [mysql](https://github.com/manzolo/qlab-plugin-mysql-lab) · [postgres](https://github.com/manzolo/qlab-plugin-postgres-lab) · [raid](https://github.com/manzolo/qlab-plugin-raid-lab) · [lvm](https://github.com/manzolo/qlab-plugin-lvm-lab) · [filesharing](https://github.com/manzolo/qlab-plugin-filesharing-lab) · [docker](https://github.com/manzolo/qlab-plugin-docker-lab) · [systemd](https://github.com/manzolo/qlab-plugin-systemd-lab) · [git](https://github.com/manzolo/qlab-plugin-git-lab) · [ml-network](https://github.com/manzolo/qlab-plugin-ml-network-lab) · [hello](https://github.com/manzolo/qlab-plugin-hello-lab) |
 | [mailcow-multipass-lab](https://github.com/manzolo/mailcow-multipass-lab) · [multipass-*](https://github.com/manzolo/?tab=repositories&q=multipass) | Tre mail server Mailcow con DNS integrato · la famiglia di lab Multipass (MariaDB, PostgreSQL, MongoDB, Redis, ELK, GNS3, Rust, RDP…) |
 
+### 🖥️ Manzolo OS e programmi
+
+| Repo | Descrizione |
+|------|-------------|
+| [manzolo-os](https://github.com/manzolo/manzolo-os) | Un Linux personale piccolo, che parte in pochi secondi e porta solo quello che serve, su Debian, Ubuntu o Arch: ISO live con base Debian da provare senza toccare il PC, file disco per Ventoy con le altre due, e gli appunti per farsi il proprio. In cammino verso la 1.0 |
+| [manzolo-commander](https://github.com/manzolo/manzolo-commander) | File manager a due pannelli alla Midnight Commander, ma grafico: anteprime, archivi, segnalibri e plugin. C e GTK3, per Linux e Windows |
+| [manzolo-notepad](https://github.com/manzolo/manzolo-notepad) | Editor di testo essenziale: schede, colori per il codice, confronto fra due file, selezione a colonna. C e GTK3, per Linux e Windows |
+| [manzolo-icons](https://github.com/manzolo/manzolo-icons) | Il tema di icone Manzolo per piccoli programmi GTK, chiaro e scuro: SVG disegnati a mano |
+| [manzolo-pe](https://github.com/manzolo/manzolo-pe) | La tua WinPE fatta da zero con l'ADK gratuito di Microsoft: uno script, una ISO avviabile (BIOS, UEFI, Ventoy) con desktop e strumenti per capire cos'ha un PC che non parte |
+| [manzolo-pe-shell](https://github.com/manzolo/manzolo-pe-shell) | Una piccola shell per Windows PE: desktop, barra e menu Start in un solo programma da 40 KB |
+
 ### 🐳 Tool Docker
 
 | Repo | Descrizione |
@@ -93,6 +111,9 @@ Mi piace far girare l'AI **in locale**: riconoscimento vocale, voice cloning, ag
 
 | Repo | Descrizione |
 |------|-------------|
+| [hackrf-web](https://github.com/manzolo/hackrf-web) | La radio nel browser con un HackRF One: bande, spettro, waterfall e registrazioni; trasmette un file audio sulle bande radioamatoriali (serve la patente) |
+| [garmin-activities](https://github.com/manzolo/garmin-activities) | Manzolo Fit: le attività di un orologio Garmin sfogliate come un album di foto, con mappa, calendario e statistiche, tutto in locale |
+| [flow-manager](https://github.com/manzolo/flow-manager) | Flussi decisionali interattivi scritti in YAML: una domanda alla volta fino all'esito, con editor visuale ed esportazione in PDF · [🌐 Apri](https://manzolo.github.io/flow-manager/) |
 | [rsync-backup](https://github.com/manzolo/rsync-backup) | Backup rsync unificato: configurazione a plugin, anteprima, dry-run e TUI |
 | [private-backup](https://github.com/manzolo/private-backup) | Backup cifrato dei file privati: remoti SSH, GPG AES256, restore selettivo, rclone |
 | [notevault](https://github.com/manzolo/notevault) | Knowledge base self-hosted con vault di segreti cifrati AES-256-GCM |
@@ -121,6 +142,13 @@ Tutti provabili subito nel browser, senza installare nulla. 👇
 | [ProteinSuite](https://github.com/manzolo/ProteinSuite) | Web app didattica su proteine, FASTA e proprietà biochimiche (IT/EN) | [Apri](https://manzolo.github.io/ProteinSuite/) |
 | [MuseoScientificoVirtuale](https://github.com/manzolo/MuseoScientificoVirtuale) | Portale di esperienze scientifiche interattive | [Apri](https://manzolo.github.io/MuseoScientificoVirtuale/) |
 | [quiz-didattici](https://github.com/manzolo/quiz-didattici) | Raccolta di quiz educativi interattivi | [Apri](https://manzolo.github.io/quiz-didattici/) |
+
+#### 🔌 Elettronica al banco
+
+| Repo | Descrizione | 🌐 Demo |
+|------|-------------|---------|
+| [piccolo-elettronico](https://github.com/manzolo/piccolo-elettronico) | Schede animate dei componenti elettronici, ognuna col suo laboratorio dei guasti: multimetro e oscilloscopio virtuali e «indovina il guasto». Fatto per il telefono | [Apri](https://manzolo.github.io/piccolo-elettronico/) |
+| [banco-prova](https://github.com/manzolo/banco-prova) | Banco di prova: componenti, multimetro e oscilloscopio che si usano, e sbagliano, come quelli veri. 24 esercizi con varianti e un banco libero (IT/EN) | [Apri](https://manzolo.github.io/banco-prova/) |
 
 #### 💻 Informatica interattiva (EDU)
 
@@ -159,11 +187,17 @@ Tutti provabili subito nel browser, senza installare nulla. 👇
 
 Linux, Docker, Git, local-AI and retrogaming enthusiast — I build tools, hands-on labs and containers, mostly for fun and learning (these days a lot with **Claude** and **Codex**). Based in Tuscany; at **CNR-IFAC** I run a mid-sized datacenter with two colleagues. Self-taught, by choice. Beyond code: ham radio **IU5VMO** (licence earned, station still to set up) and I write songs, mostly for myself, with [Suno](https://suno.com/@manzolo).
 
-> 🗂️ **Interactive project menu:** [manzolo.github.io/manzolo](https://manzolo.github.io/manzolo/) — a home page of macro-topics with dedicated subpages ([🤖 AI & LLM](https://manzolo.github.io/manzolo/#/ai) · [🧪 Labs](https://manzolo.github.io/manzolo/#/labs) · [🐳 Docker](https://manzolo.github.io/manzolo/#/docker) · [🛠️ Tools](https://manzolo.github.io/manzolo/#/tools) · [🔬 Science](https://manzolo.github.io/manzolo/#/science) · [🗃️ More repos](https://manzolo.github.io/manzolo/#/more), updated live), with global search and live GitHub stars.
+> 🗂️ **Interactive project menu:** [manzolo.github.io/manzolo](https://manzolo.github.io/manzolo/) — a home page of macro-topics with dedicated subpages ([🤖 AI & LLM](https://manzolo.github.io/manzolo/#/ai) · [🧪 Labs](https://manzolo.github.io/manzolo/#/labs) · [🖥️ Manzolo OS](https://manzolo.github.io/manzolo/#/apps) · [🐳 Docker](https://manzolo.github.io/manzolo/#/docker) · [🛠️ Tools](https://manzolo.github.io/manzolo/#/tools) · [🔬 Science](https://manzolo.github.io/manzolo/#/science) · [🗃️ More repos](https://manzolo.github.io/manzolo/#/more), updated live), with global search and live GitHub stars.
 
 ### 🤖 AI & LLM
 
 I love running AI **locally**: speech recognition, voice cloning, LLM agents, document intelligence — all Dockerized, no cloud API keys required. Together these projects form the **[Local AI Lab](https://github.com/manzolo/local-ai-lab)**: they share the same conventions (`local-ai-net` network, `OLLAMA_HOST`) and compose into pipelines.
+
+#### 🧱 Understand AI from zero
+
+| Repo | Description |
+|------|-------------|
+| [MyFirstModel](https://github.com/manzolo/MyFirstModel) | My first model: build a small neural network from zero, one idea at a time, from a single number to a model that writes with PyTorch. 20 lessons with videos; the first 15 run in the page (IT/EN). Made to learn: it may contain mistakes · [🌐 Open](https://manzolo.github.io/MyFirstModel/) |
 
 #### 🎙️ Speech & Voice
 
@@ -183,6 +217,7 @@ I love running AI **locally**: speech recognition, voice cloning, LLM agents, do
 | Repo | Description |
 |------|-------------|
 | [local-ai-lab](https://github.com/manzolo/local-ai-lab) 🧠 | The hub of the local AI family: project map, shared conventions and composable pipelines |
+| [local-ai-core](https://github.com/manzolo/local-ai-core) | Local AI services behind one API and one web page: semantic search and cited answers over your notes, PDFs and scans to Markdown, transcription, images and speech, all on your own GPU |
 | [ollama-docker](https://github.com/manzolo/ollama-docker) | Ollama + Open WebUI with NVIDIA support: the heart of the Local AI Lab |
 | [mcp-lab](https://github.com/manzolo/mcp-lab) | Model Context Protocol playground: give an LLM "arms and legs" with local tools |
 | [ollama-agents](https://github.com/manzolo/ollama-agents) | Docker Compose architecture for multiple specialized AI agents |
@@ -228,6 +263,17 @@ I love running AI **locally**: speech recognition, voice cloning, LLM agents, do
 | More qlab plugins | [dns](https://github.com/manzolo/qlab-plugin-dns-lab) · [dhcp](https://github.com/manzolo/qlab-plugin-dhcp-lab) · [firewall](https://github.com/manzolo/qlab-plugin-firewall-lab) · [vpn](https://github.com/manzolo/qlab-plugin-vpn-lab) · [ssh](https://github.com/manzolo/qlab-plugin-ssh-lab) · [pxe](https://github.com/manzolo/qlab-plugin-pxe-lab) · [nginx](https://github.com/manzolo/qlab-plugin-nginx-lab) · [apache](https://github.com/manzolo/qlab-plugin-apache-lab) · [mail](https://github.com/manzolo/qlab-plugin-mail-lab) · [ldap](https://github.com/manzolo/qlab-plugin-ldap-lab) · [pam](https://github.com/manzolo/qlab-plugin-pam-lab) · [mysql](https://github.com/manzolo/qlab-plugin-mysql-lab) · [postgres](https://github.com/manzolo/qlab-plugin-postgres-lab) · [raid](https://github.com/manzolo/qlab-plugin-raid-lab) · [lvm](https://github.com/manzolo/qlab-plugin-lvm-lab) · [filesharing](https://github.com/manzolo/qlab-plugin-filesharing-lab) · [docker](https://github.com/manzolo/qlab-plugin-docker-lab) · [systemd](https://github.com/manzolo/qlab-plugin-systemd-lab) · [git](https://github.com/manzolo/qlab-plugin-git-lab) · [ml-network](https://github.com/manzolo/qlab-plugin-ml-network-lab) · [hello](https://github.com/manzolo/qlab-plugin-hello-lab) |
 | [mailcow-multipass-lab](https://github.com/manzolo/mailcow-multipass-lab) · [multipass-*](https://github.com/manzolo/?tab=repositories&q=multipass) | Three Mailcow mail servers with integrated DNS · the Multipass lab family (MariaDB, PostgreSQL, MongoDB, Redis, ELK, GNS3, Rust, RDP…) |
 
+### 🖥️ Manzolo OS & Programs
+
+| Repo | Description |
+|------|-------------|
+| [manzolo-os](https://github.com/manzolo/manzolo-os) | A small personal Linux that starts in seconds and carries only what it needs, on Debian, Ubuntu or Arch: Debian-based live ISOs to try without touching the PC, disk files for Ventoy with the other two, and the notes to make your own. On its way to 1.0 |
+| [manzolo-commander](https://github.com/manzolo/manzolo-commander) | Two-panel file manager after Midnight Commander, but graphical: previews, archives, bookmarks and plugins. C and GTK3, for Linux and Windows |
+| [manzolo-notepad](https://github.com/manzolo/manzolo-notepad) | Minimal text editor: tabs, syntax colours, two files side by side, column selection. C and GTK3, for Linux and Windows |
+| [manzolo-icons](https://github.com/manzolo/manzolo-icons) | The Manzolo icon theme for small GTK programs, light and dark: hand-written SVG |
+| [manzolo-pe](https://github.com/manzolo/manzolo-pe) | Your own WinPE built from scratch with Microsoft's free ADK: one script, a bootable ISO (BIOS, UEFI, Ventoy) with a desktop and tools to find out what is wrong with a PC that does not start |
+| [manzolo-pe-shell](https://github.com/manzolo/manzolo-pe-shell) | A small shell for Windows PE: desktop, taskbar and Start menu in one 40 KB program |
+
 ### 🐳 Docker Tools
 
 | Repo | Description |
@@ -244,6 +290,9 @@ I love running AI **locally**: speech recognition, voice cloning, LLM agents, do
 
 | Repo | Description |
 |------|-------------|
+| [hackrf-web](https://github.com/manzolo/hackrf-web) | The radio in your browser with a HackRF One: bands, spectrum, waterfall and recordings; transmits an audio file on the amateur bands (licence needed) |
+| [garmin-activities](https://github.com/manzolo/garmin-activities) | Manzolo Fit: browse the activities of a Garmin watch like a photo roll, with map, calendar and statistics, all local |
+| [flow-manager](https://github.com/manzolo/flow-manager) | Interactive decision flows written in YAML: one question at a time down to the outcome, with a visual builder and PDF export · [🌐 Open](https://manzolo.github.io/flow-manager/) |
 | [rsync-backup](https://github.com/manzolo/rsync-backup) | Unified rsync backup: plugin-based config, preview, dry-run and TUI |
 | [private-backup](https://github.com/manzolo/private-backup) | Encrypted backup of private files: SSH remotes, GPG AES256, selective restore, rclone |
 | [notevault](https://github.com/manzolo/notevault) | Self-hosted knowledge base with an AES-256-GCM encrypted secrets vault |
@@ -272,6 +321,13 @@ All playable right in your browser, nothing to install. 👇
 | [ProteinSuite](https://github.com/manzolo/ProteinSuite) | Educational web app for proteins, FASTA and biochemical properties (IT/EN) | [Open](https://manzolo.github.io/ProteinSuite/) |
 | [MuseoScientificoVirtuale](https://github.com/manzolo/MuseoScientificoVirtuale) | Portal of interactive science experiences | [Open](https://manzolo.github.io/MuseoScientificoVirtuale/) |
 | [quiz-didattici](https://github.com/manzolo/quiz-didattici) | Collection of interactive educational quizzes | [Open](https://manzolo.github.io/quiz-didattici/) |
+
+#### 🔌 Electronics at the bench
+
+| Repo | Description | 🌐 Demo |
+|------|-------------|---------|
+| [piccolo-elettronico](https://github.com/manzolo/piccolo-elettronico) | Animated cards of the electronic components, each with its own fault lab: virtual multimeter and oscilloscope, and «guess the fault». Made for phones (Italian) | [Open](https://manzolo.github.io/piccolo-elettronico/) |
+| [banco-prova](https://github.com/manzolo/banco-prova) | Test bench: components, a multimeter and an oscilloscope that work, and go wrong, like the real ones. 24 exercises with variants and a free bench (IT/EN) | [Open](https://manzolo.github.io/banco-prova/) |
 
 #### 💻 Interactive Computer Science (EDU)
 
