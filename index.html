@@ -209,6 +209,10 @@
     color: var(--text); text-decoration: none;
   }
   .card-name:hover { color: var(--accent); text-decoration: underline; }
+  .card.old { background: transparent; border-style: dashed; }
+  .card.old .card-name { color: var(--muted); }
+  .card-new { font-size: 0.9rem; color: var(--text); }
+  .card-new a { color: var(--accent); font-family: var(--mono); font-weight: 600; }
   .chip {
     font-family: var(--mono); font-size: 0.68rem; font-weight: 700;
     padding: 0.12rem 0.45rem; border-radius: 999px; letter-spacing: 0.03em;
@@ -288,7 +292,7 @@
 const R = "https://github.com/manzolo/";
 const P = "https://manzolo.github.io/";
 
-// data: [repo, it, en, {demo, star, edu}]
+// data: [repo, it, en, {demo, star, edu, old}]  (old = il repo che lo ha sostituito)
 const DATA = [
   { id:"ai", it:"🤖 AI & LLM", en:"🤖 AI & LLM",
     desc_it:"Il Local AI Lab: Whisper, TTS/STT, voice cloning, agenti Ollama, MCP e documenti intelligenti — tutto in locale, tutto in Docker, tutto sulla stessa rete.",
@@ -322,15 +326,15 @@ const DATA = [
     ]},
     { it:"📄 Documenti intelligenti", en:"📄 Document Intelligence", items:[
       ["ollapdf","Chatta con i tuoi PDF in locale via Ollama","Chat with your PDFs locally via Ollama",{}],
-      ["PDF-Chatbot-Ollama-Langchain-Docker","Chatbot sui tuoi PDF con LangChain e Ollama","Chat with your PDFs via LangChain and Ollama",{}],
-      ["pdf2text-converter","Estrazione testo da PDF con AI (FastAPI + Docker)","AI-powered PDF text extraction (FastAPI + Docker)",{}],
       ["dots.ocr-docker","OCR Dockerizzato con modello vision-language dots.ocr su vLLM","Dockerized OCR with the dots.ocr vision-language model on vLLM",{}],
       ["text-converter","Conversione testi in DOCX/PDF/HTML/Markdown con AI locale","Ollama-powered text transformation to DOCX/PDF/HTML/Markdown",{}],
-      ["bark-docker","Bark (Suno) containerizzato: file audio generati dal testo","Bark (Suno) containerized: generate audio files from text",{}],
       ["memvid-docker","Documenti codificati come QR-code in MP4, interrogabili via Ollama","Documents encoded as QR-codes in MP4, queried via Ollama",{}],
     ]},
-    { it:"🎨 Generazione immagini", en:"🎨 Image Generation", items:[
-      ["fooocus-docker","Fooocus (Stable Diffusion XL) con Docker Compose","Fooocus (Stable Diffusion XL) with Docker Compose",{}],
+    { it:"🕰️ Superati", en:"🕰️ Superseded", items:[
+      ["fooocus-docker","Fooocus (Stable Diffusion XL) con Docker Compose","Fooocus (Stable Diffusion XL) with Docker Compose",{old:"local-ai-core"}],
+      ["PDF-Chatbot-Ollama-Langchain-Docker","Chatbot sui tuoi PDF con LangChain e Ollama","Chat with your PDFs via LangChain and Ollama",{old:"local-ai-core"}],
+      ["pdf2text-converter","Estrazione testo da PDF con AI (FastAPI + Docker)","AI-powered PDF text extraction (FastAPI + Docker)",{old:"local-ai-core"}],
+      ["bark-docker","Bark (Suno) containerizzato: file audio generati dal testo","Bark (Suno) containerized: generate audio files from text",{old:"bark-tts-server"}],
     ]},
   ]},
   { id:"labs", it:"🧪 Virtualizzazione e laboratori", en:"🧪 Virtualization & Hands-on Labs",
@@ -340,7 +344,6 @@ const DATA = [
     { it:"🖥️ VM QEMU/KVM e installazioni automatiche", en:"🖥️ QEMU/KVM VMs & Unattended Installs", items:[
       ["qemu-iso-lab","VM Linux, BSD e Windows su QEMU/KVM installate a zero clic: oltre 100 profili JSON (56 unattended, da Ubuntu 8.04 a Windows NT 4), lab multi-VM (pfSense + Pi-hole, cluster Proxmox), dashboard web e da terminale, reinstallazioni verificate da una matrice di test","Linux, BSD and Windows VMs on QEMU/KVM installed with zero clicks: 100+ JSON profiles (56 unattended, from Ubuntu 8.04 to Windows NT 4), multi-VM labs (pfSense + Pi-hole, Proxmox cluster), web and terminal dashboards, reinstalls checked by a real test matrix",{}],
       ["qemu-playground","Lubuntu 26.04 e Windows 11 installati unattended, con le prove di ogni run: timeline, screenshot QMP e report HTML offline. Niente libvirt, niente root","Lubuntu 26.04 and Windows 11 installed unattended, with evidence of every run: timelines, QMP screenshots and offline HTML reports. No libvirt, no root",{}],
-      ["kvm-lab","Il mio lab KVM/libvirt: un registro unico delle VM, ISO con autoinstall integrato e installazioni senza tastiera (Ubuntu, Debian, Rocky, Fedora, openSUSE, Windows)","My KVM/libvirt lab: a single VM registry, ISOs with built-in autoinstall and hands-off installs (Ubuntu, Debian, Rocky, Fedora, openSUSE, Windows)",{}],
       ["proxmox-lab","Un cluster Proxmox VE a 3 nodi su un solo host, con autoinstall ripetibile su QEMU","A 3-node Proxmox VE cluster on a single host, with repeatable QEMU autoinstall",{}],
       ["omv-qemu-lab","Amministrazione NAS con OpenMediaVault in una VM: RAID, dischi guasti e recupero","NAS administration with OpenMediaVault in a VM: RAID, failing disks and recovery",{}],
       ["qemu-storage-lab","Impara RAID mdadm e LVM in una VM usa-e-getta","Learn mdadm RAID & LVM inside a disposable QEMU VM",{}],
@@ -389,6 +392,9 @@ const DATA = [
       ["multipass-rust","Ambiente Rust in una VM Multipass","A Rust environment in a Multipass VM",{}],
       ["multipass-rdp","Desktop remoto RDP su una VM Multipass","RDP remote desktop on a Multipass VM",{}],
       ["multipass_ssl_certificate_management","Gestione di certificati SSL con VM Multipass","SSL certificate management with Multipass VMs",{}],
+    ]},
+    { it:"🕰️ Superati", en:"🕰️ Superseded", items:[
+      ["kvm-lab","Il mio lab KVM/libvirt: un registro unico delle VM, ISO con autoinstall integrato e installazioni senza tastiera (Ubuntu, Debian, Rocky, Fedora, openSUSE, Windows)","My KVM/libvirt lab: a single VM registry, ISOs with built-in autoinstall and hands-off installs (Ubuntu, Debian, Rocky, Fedora, openSUSE, Windows)",{old:"qemu-iso-lab"}],
     ]},
   ]},
   { id:"apps", it:"🖥️ Manzolo OS e programmi", en:"🖥️ Manzolo OS & Programs",
@@ -560,13 +566,17 @@ function card(item) {
   const demoLnk = meta.demo
     ? `<a class="lnk demo" href="${P}${meta.demo}/" target="_blank" rel="noopener">${ICON_EXT} ${demoLabel}</a>`
     : "";
+  const newer = meta.old
+    ? `<p class="card-new">${lang === "it" ? "Al suo posto:" : "Use instead:"} <a href="${R}${meta.old}" target="_blank" rel="noopener">${meta.old}</a></p>`
+    : "";
   const haystack = (repo + " " + it + " " + en).toLowerCase();
-  return `<article class="card" data-search="${haystack.replace(/"/g,'')}">
+  return `<article class="card${meta.old ? " old" : ""}" data-search="${haystack.replace(/"/g,'')}">
     <div class="card-top">
       <a class="card-name" href="${R}${repo}" target="_blank" rel="noopener">${repo}</a>
       ${chips.join("")}
     </div>
     <p class="card-desc">${desc}</p>
+    ${newer}
     <div class="card-links">
       <a class="lnk repo" href="${R}${repo}" target="_blank" rel="noopener">${ICON_GH} repo</a>
       ${demoLnk}
@@ -596,7 +606,7 @@ function sectionHtml(sec) {
 }
 
 function featured(sec) {
-  const items = flatItems(sec);
+  const items = flatItems(sec).filter(i => !(i[3] && i[3].old));
   const score = i => stars(i) * 1000 + (i[3] && i[3].demo ? 1 : 0);
   return [...items].sort((a, b) => score(b) - score(a)).slice(0, 3);
 }

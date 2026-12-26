@@ -53,17 +53,18 @@ Mi piace far girare l'AI **in locale**: riconoscimento vocale, voice cloning, ag
 | Repo | Descrizione |
 |------|-------------|
 | [ollapdf](https://github.com/manzolo/ollapdf) | Chatta con i tuoi PDF in locale via Ollama |
-| [PDF-Chatbot-Ollama-Langchain-Docker](https://github.com/manzolo/PDF-Chatbot-Ollama-Langchain-Docker) | Chatbot sui tuoi PDF con LangChain e Ollama |
-| [pdf2text-converter](https://github.com/manzolo/pdf2text-converter) | Estrazione testo da PDF con AI (FastAPI + Docker) |
 | [dots.ocr-docker](https://github.com/manzolo/dots.ocr-docker) | OCR Dockerizzato con modello vision-language dots.ocr su vLLM |
 | [text-converter](https://github.com/manzolo/text-converter) | Conversione testi in DOCX/PDF/HTML/Markdown con AI locale |
 | [memvid-docker](https://github.com/manzolo/memvid-docker) | Documenti codificati come QR-code in MP4, interrogabili via Ollama |
 
-#### 🎨 Generazione immagini
+#### 🕰️ Superati
 
-| Repo | Descrizione |
-|------|-------------|
-| [fooocus-docker](https://github.com/manzolo/fooocus-docker) | Fooocus (Stable Diffusion XL) con Docker Compose |
+| Repo | Cosa faceva | Al suo posto |
+|------|-------------|-------------|
+| [fooocus-docker](https://github.com/manzolo/fooocus-docker) | Fooocus (Stable Diffusion XL) con Docker Compose | [local-ai-core](https://github.com/manzolo/local-ai-core) |
+| [PDF-Chatbot-Ollama-Langchain-Docker](https://github.com/manzolo/PDF-Chatbot-Ollama-Langchain-Docker) | Chatbot sui tuoi PDF con LangChain e Ollama | [local-ai-core](https://github.com/manzolo/local-ai-core) |
+| [pdf2text-converter](https://github.com/manzolo/pdf2text-converter) | Estrazione testo da PDF con AI (FastAPI + Docker) | [local-ai-core](https://github.com/manzolo/local-ai-core) |
+| [bark-docker](https://github.com/manzolo/bark-docker) | Bark (Suno) containerizzato: file audio generati dal testo | [bark-tts-server](https://github.com/manzolo/bark-tts-server) |
 
 ### 🧪 Virtualizzazione e laboratori
 
@@ -71,7 +72,6 @@ Mi piace far girare l'AI **in locale**: riconoscimento vocale, voice cloning, ag
 |------|-------------|
 | [qemu-iso-lab](https://github.com/manzolo/qemu-iso-lab) 🆕 | VM Linux, BSD e Windows su QEMU/KVM installate a zero clic: oltre 100 profili JSON (56 unattended, da Ubuntu 8.04 a Windows NT 4), lab multi-VM (pfSense + Pi-hole, cluster Proxmox), dashboard web e da terminale, reinstallazioni verificate da una matrice di test |
 | [qemu-playground](https://github.com/manzolo/qemu-playground) | Lubuntu 26.04 e Windows 11 installati unattended, con le prove di ogni run: timeline, screenshot QMP e report HTML offline. Niente libvirt, niente root |
-| [kvm-lab](https://github.com/manzolo/kvm-lab) | Il mio lab KVM/libvirt: registro unico delle VM, ISO con autoinstall integrato, installazioni senza tastiera |
 | [proxmox-lab](https://github.com/manzolo/proxmox-lab) · [omv-qemu-lab](https://github.com/manzolo/omv-qemu-lab) | Cluster Proxmox VE a 3 nodi su un solo host · NAS OpenMediaVault in VM: RAID, dischi guasti e recupero |
 | [ubuntu-autoinstall-builder](https://github.com/manzolo/ubuntu-autoinstall-builder) · [terraform-libvirt-playground](https://github.com/manzolo/terraform-libvirt-playground) | Wizard per ISO Ubuntu autoinstall · VM KVM locali come infrastructure-as-code con Terraform + libvirt |
 | [qlab](https://github.com/manzolo/qlab) | Laboratori QEMU pronti all'uso, a plugin (DNS, firewall, RAID, LDAP, mail…) |
@@ -83,6 +83,12 @@ Mi piace far girare l'AI **in locale**: riconoscimento vocale, voice cloning, ag
 | [qlab-plugin-container-lab](https://github.com/manzolo/qlab-plugin-container-lab) | Container Lab a plugin per qlab: **un container è un processo, e lo si misura** — namespace/cgroup a mano prima di Docker, immagini immutabili, build non-root riproducibili, volumi, DNS dei container, sicurezza (l'operazione vietata fallisce davvero), l'incidente del registry senza auth, e un capstone Compose multi-servizio (11 capitoli) |
 | Altri plugin qlab | [dns](https://github.com/manzolo/qlab-plugin-dns-lab) · [dhcp](https://github.com/manzolo/qlab-plugin-dhcp-lab) · [firewall](https://github.com/manzolo/qlab-plugin-firewall-lab) · [vpn](https://github.com/manzolo/qlab-plugin-vpn-lab) · [ssh](https://github.com/manzolo/qlab-plugin-ssh-lab) · [pxe](https://github.com/manzolo/qlab-plugin-pxe-lab) · [nginx](https://github.com/manzolo/qlab-plugin-nginx-lab) · [apache](https://github.com/manzolo/qlab-plugin-apache-lab) · [mail](https://github.com/manzolo/qlab-plugin-mail-lab) · [ldap](https://github.com/manzolo/qlab-plugin-ldap-lab) · [pam](https://github.com/manzolo/qlab-plugin-pam-lab) · [mysql](https://github.com/manzolo/qlab-plugin-mysql-lab) · [postgres](https://github.com/manzolo/qlab-plugin-postgres-lab) · [raid](https://github.com/manzolo/qlab-plugin-raid-lab) · [lvm](https://github.com/manzolo/qlab-plugin-lvm-lab) · [filesharing](https://github.com/manzolo/qlab-plugin-filesharing-lab) · [docker](https://github.com/manzolo/qlab-plugin-docker-lab) · [systemd](https://github.com/manzolo/qlab-plugin-systemd-lab) · [git](https://github.com/manzolo/qlab-plugin-git-lab) · [ml-network](https://github.com/manzolo/qlab-plugin-ml-network-lab) · [hello](https://github.com/manzolo/qlab-plugin-hello-lab) |
 | [mailcow-multipass-lab](https://github.com/manzolo/mailcow-multipass-lab) · [multipass-*](https://github.com/manzolo/?tab=repositories&q=multipass) | Tre mail server Mailcow con DNS integrato · la famiglia di lab Multipass (MariaDB, PostgreSQL, MongoDB, Redis, ELK, GNS3, Rust, RDP…) |
+
+#### 🕰️ Superati
+
+| Repo | Cosa faceva | Al suo posto |
+|------|-------------|-------------|
+| [kvm-lab](https://github.com/manzolo/kvm-lab) | Il mio lab KVM/libvirt: registro unico delle VM, ISO con autoinstall integrato, installazioni senza tastiera | [qemu-iso-lab](https://github.com/manzolo/qemu-iso-lab) |
 
 ### 🖥️ Manzolo OS e programmi
 
@@ -232,17 +238,18 @@ I love running AI **locally**: speech recognition, voice cloning, LLM agents, do
 | Repo | Description |
 |------|-------------|
 | [ollapdf](https://github.com/manzolo/ollapdf) | Chat with your PDFs locally via Ollama |
-| [PDF-Chatbot-Ollama-Langchain-Docker](https://github.com/manzolo/PDF-Chatbot-Ollama-Langchain-Docker) | Chat with your PDFs via LangChain and Ollama |
-| [pdf2text-converter](https://github.com/manzolo/pdf2text-converter) | AI-powered PDF text extraction (FastAPI + Docker) |
 | [dots.ocr-docker](https://github.com/manzolo/dots.ocr-docker) | Dockerized OCR with the dots.ocr vision-language model on vLLM |
 | [text-converter](https://github.com/manzolo/text-converter) | Ollama-powered text transformation to DOCX/PDF/HTML/Markdown |
 | [memvid-docker](https://github.com/manzolo/memvid-docker) | Documents encoded as QR-codes in MP4, queried via Ollama |
 
-#### 🎨 Image Generation
+#### 🕰️ Superseded
 
-| Repo | Description |
-|------|-------------|
-| [fooocus-docker](https://github.com/manzolo/fooocus-docker) | Fooocus (Stable Diffusion XL) with Docker Compose |
+| Repo | What it did | Use instead |
+|------|-------------|-------------|
+| [fooocus-docker](https://github.com/manzolo/fooocus-docker) | Fooocus (Stable Diffusion XL) with Docker Compose | [local-ai-core](https://github.com/manzolo/local-ai-core) |
+| [PDF-Chatbot-Ollama-Langchain-Docker](https://github.com/manzolo/PDF-Chatbot-Ollama-Langchain-Docker) | Chat with your PDFs via LangChain and Ollama | [local-ai-core](https://github.com/manzolo/local-ai-core) |
+| [pdf2text-converter](https://github.com/manzolo/pdf2text-converter) | AI-powered PDF text extraction (FastAPI + Docker) | [local-ai-core](https://github.com/manzolo/local-ai-core) |
+| [bark-docker](https://github.com/manzolo/bark-docker) | Bark (Suno) containerized: generate audio files from text | [bark-tts-server](https://github.com/manzolo/bark-tts-server) |
 
 ### 🧪 Virtualization & Hands-on Labs
 
@@ -250,7 +257,6 @@ I love running AI **locally**: speech recognition, voice cloning, LLM agents, do
 |------|-------------|
 | [qemu-iso-lab](https://github.com/manzolo/qemu-iso-lab) 🆕 | Linux, BSD and Windows VMs on QEMU/KVM installed with zero clicks: 100+ JSON profiles (56 unattended, from Ubuntu 8.04 to Windows NT 4), multi-VM labs (pfSense + Pi-hole, Proxmox cluster), web and terminal dashboards, reinstalls checked by a real test matrix |
 | [qemu-playground](https://github.com/manzolo/qemu-playground) | Lubuntu 26.04 and Windows 11 installed unattended, with evidence of every run: timelines, QMP screenshots and offline HTML reports. No libvirt, no root |
-| [kvm-lab](https://github.com/manzolo/kvm-lab) | My KVM/libvirt lab: a single VM registry, ISOs with built-in autoinstall, hands-off installs |
 | [proxmox-lab](https://github.com/manzolo/proxmox-lab) · [omv-qemu-lab](https://github.com/manzolo/omv-qemu-lab) | 3-node Proxmox VE cluster on one host · OpenMediaVault NAS in a VM: RAID, failing disks and recovery |
 | [ubuntu-autoinstall-builder](https://github.com/manzolo/ubuntu-autoinstall-builder) · [terraform-libvirt-playground](https://github.com/manzolo/terraform-libvirt-playground) | Wizard for Ubuntu autoinstall ISOs · local KVM VMs as infrastructure-as-code with Terraform + libvirt |
 | [qlab](https://github.com/manzolo/qlab) | Plugin-based hands-on QEMU labs (DNS, firewall, RAID, LDAP, mail…) |
@@ -262,6 +268,12 @@ I love running AI **locally**: speech recognition, voice cloning, LLM agents, do
 | [qlab-plugin-container-lab](https://github.com/manzolo/qlab-plugin-container-lab) | Container Lab qlab plugin: **a container is a process, and we measure it** — namespaces/cgroups by hand before Docker, immutable images, reproducible non-root builds, volumes, container DNS, security (the forbidden op really fails), the no-auth registry incident, and a multi-service Compose capstone (11 chapters) |
 | More qlab plugins | [dns](https://github.com/manzolo/qlab-plugin-dns-lab) · [dhcp](https://github.com/manzolo/qlab-plugin-dhcp-lab) · [firewall](https://github.com/manzolo/qlab-plugin-firewall-lab) · [vpn](https://github.com/manzolo/qlab-plugin-vpn-lab) · [ssh](https://github.com/manzolo/qlab-plugin-ssh-lab) · [pxe](https://github.com/manzolo/qlab-plugin-pxe-lab) · [nginx](https://github.com/manzolo/qlab-plugin-nginx-lab) · [apache](https://github.com/manzolo/qlab-plugin-apache-lab) · [mail](https://github.com/manzolo/qlab-plugin-mail-lab) · [ldap](https://github.com/manzolo/qlab-plugin-ldap-lab) · [pam](https://github.com/manzolo/qlab-plugin-pam-lab) · [mysql](https://github.com/manzolo/qlab-plugin-mysql-lab) · [postgres](https://github.com/manzolo/qlab-plugin-postgres-lab) · [raid](https://github.com/manzolo/qlab-plugin-raid-lab) · [lvm](https://github.com/manzolo/qlab-plugin-lvm-lab) · [filesharing](https://github.com/manzolo/qlab-plugin-filesharing-lab) · [docker](https://github.com/manzolo/qlab-plugin-docker-lab) · [systemd](https://github.com/manzolo/qlab-plugin-systemd-lab) · [git](https://github.com/manzolo/qlab-plugin-git-lab) · [ml-network](https://github.com/manzolo/qlab-plugin-ml-network-lab) · [hello](https://github.com/manzolo/qlab-plugin-hello-lab) |
 | [mailcow-multipass-lab](https://github.com/manzolo/mailcow-multipass-lab) · [multipass-*](https://github.com/manzolo/?tab=repositories&q=multipass) | Three Mailcow mail servers with integrated DNS · the Multipass lab family (MariaDB, PostgreSQL, MongoDB, Redis, ELK, GNS3, Rust, RDP…) |
+
+#### 🕰️ Superseded
+
+| Repo | What it did | Use instead |
+|------|-------------|-------------|
+| [kvm-lab](https://github.com/manzolo/kvm-lab) | My KVM/libvirt lab: a single VM registry, ISOs with built-in autoinstall, hands-off installs | [qemu-iso-lab](https://github.com/manzolo/qemu-iso-lab) |
 
 ### 🖥️ Manzolo OS & Programs
 
